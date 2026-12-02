@@ -1,15 +1,15 @@
 Inventory sync report
-Run: 2026-12-01 03:53 UTC
-Vehicles: 97  (new 65, used 32)
+Run: 2026-12-02 11:47 UTC
+Vehicles: 96  (new 64, used 32)
 
-  New   Outlander PHEV         30
+  New   Outlander PHEV         29
   New   Eclipse Cross          14
-  New   Outlander              12
+  New   Outlander              11
   New   RVR                    8
-  New   Eclipse Sportback      1
+  New   Eclipse Sportback      2
+  Used  Outlander              3
   Used  Outlander PHEV         3
   Used  1500                   2
-  Used  Outlander              2
   Used  1500 Classic           1
   Used  4Runner                1
   Used  911                    1
@@ -26,7 +26,6 @@ Vehicles: 97  (new 65, used 32)
   Used  MDX                    1
   Used  MX-30 EV               1
   Used  Mazda3 Sport           1
-  Used  Model 3                1
   Used  RVR                    1
   Used  Range Rover Evoque     1
   Used  Rogue                  1
@@ -35,6 +34,3 @@ Vehicles: 97  (new 65, used 32)
   Used  Sentra                 1
   Used  Sportage               1
   Used  X1                     1
-
-Skipped (1):
-  https://www.valleymitsubishi.ca/new/inventory/2027-Mitsubishi-Eclipse_Sportback-id14701462.html  Could not load https://www.valleymitsubishi.ca/new/inventory/2027-Mitsubishi-Eclipse_Sportback-id14701462.html (The read operation timed out)
