@@ -1,10 +1,10 @@
 Inventory sync report
-Run: 2026-12-06 21:18 UTC
-Vehicles: 93  (new 63, used 30)
+Run: 2026-12-08 03:05 UTC
+Vehicles: 91  (new 61, used 30)
 
   New   Outlander PHEV         28
-  New   Eclipse Cross          14
-  New   Outlander              11
+  New   Eclipse Cross          13
+  New   Outlander              10
   New   RVR                    8
   New   Eclipse Sportback      2
   Used  Outlander              3
@@ -33,5 +33,6 @@ Vehicles: 93  (new 63, used 30)
   Used  Sportage               1
   Used  X1                     1
 
-Skipped (1):
-  https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Outlander_PHEV-id14404034.html  Could not load https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Outlander_PHEV-id14404034.html (The read operation timed out)
+Skipped (2):
+  https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Eclipse_Cross-id13274822.html  Could not load https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Eclipse_Cross-id13274822.html (The read operation timed out)
+  https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Outlander-id13539831.html  Could not load https://www.valleymitsubishi.ca/new/inventory/2026-Mitsubishi-Outlander-id13539831.html (The read operation timed out)
