@@ -1,8 +1,9 @@
 Inventory sync report
-Run: 2026-12-17 18:22 UTC
-Vehicles: 67  (new 36, used 31)
+Run: 2026-12-18 18:08 UTC
+Vehicles: 91  (new 60, used 31)
 
-  New   Eclipse Cross          14
+  New   Outlander PHEV         25
+  New   Eclipse Cross          13
   New   Outlander              12
   New   RVR                    8
   New   Eclipse Sportback      2
