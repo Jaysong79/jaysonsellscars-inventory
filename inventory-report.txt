@@ -1,6 +1,6 @@
 Inventory sync report
-Run: 2026-12-18 18:08 UTC
-Vehicles: 91  (new 60, used 31)
+Run: 2026-12-19 17:34 UTC
+Vehicles: 93  (new 60, used 33)
 
   New   Outlander PHEV         25
   New   Eclipse Cross          13
@@ -18,6 +18,7 @@ Vehicles: 91  (new 60, used 31)
   Used  Colorado               1
   Used  Corolla Hatchback      1
   Used  Equinox EV             1
+  Used  GLC                    1
   Used  Grand Caravan          1
   Used  Highlander             1
   Used  Impreza                1
@@ -25,6 +26,7 @@ Vehicles: 91  (new 60, used 31)
   Used  MDX                    1
   Used  MX-30 EV               1
   Used  Mazda3 Sport           1
+  Used  Outback                1
   Used  RVR                    1
   Used  Range Rover Evoque     1
   Used  Rogue                  1
